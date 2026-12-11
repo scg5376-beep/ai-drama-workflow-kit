@@ -1,0 +1,39 @@
+{
+  // 이 작업 폴더에서만 적용되는 VS Code 설정 (ai-drama-workflow-kit)
+
+  // 폴더를 열면 Claude Code 세션을 자동으로 이어받는다(.vscode/tasks.json) — 이 폴더에서만 허용
+  "task.allowAutomaticTasks": "on",
+
+  // 터미널에서 한글 파일명·한글 출력이 깨지지 않게
+  "terminal.integrated.env.windows": { "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8" },
+  "terminal.integrated.env.osx": { "PYTHONUTF8": "1" },
+  "terminal.integrated.env.linux": { "PYTHONUTF8": "1" },
+
+  // 저장 깜빡 방지 — 손으로 고친 대본·규칙이 바로 저장되어 Claude Code 가 최신판을 읽는다
+  "files.autoSave": "afterDelay",
+
+  // 탐색기: 폴더 먼저, 같은 종류끼리
+  "explorer.sortOrder": "type",
+
+  // 검색·감시에서 무거운 폴더 빼기 (영상·node_modules 때문에 VS Code 가 느려지는 것 방지)
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.git": true,
+    "편집_리모션/out": true,
+    "**/*.mp4": true
+  },
+  "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "**/*.mp4": true,
+    "**/*.wav": true
+  },
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+
+  // 영상 파일이 많아도 git 경고를 띄우지 않음
+  "git.ignoreLimitWarning": true,
+
+  // 문서(.md)는 줄바꿈해서 보기 — 표·긴 문장이 화면 밖으로 안 나가게
+  "[markdown]": { "editor.wordWrap": "on" }
+}

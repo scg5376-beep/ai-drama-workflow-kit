@@ -1,0 +1,11 @@
+{
+  // 이 폴더를 열면 VS Code 가 «추천 확장을 설치할까요?»라고 묻는다 → «모두 설치»
+  "recommendations": [
+    "anthropic.claude-code",
+    "ms-ceintl.vscode-language-pack-ko",
+    "ms-python.python",
+    "yzhang.markdown-all-in-one",
+    "bierner.markdown-preview-github-styles",
+    "eamodio.gitlens"
+  ]
+}

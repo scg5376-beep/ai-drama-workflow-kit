@@ -1,0 +1,31 @@
+{
+  // VS Code 로 이 폴더를 열면 아래 터미널에서 Claude Code 를 «지난 대화 이어서»로 자동 실행한다.
+  // 이어 갈 대화가 없으면 새 대화로 시작한다.
+  // 안 뜨면 한 번만: Ctrl+Shift+P(맥은 Cmd+Shift+P) → "Tasks: Manage Automatic Tasks" → "Allow Automatic Tasks"
+  // 손으로 실행: Ctrl+Shift+P → "Tasks: Run Task" → "Claude 세션 이어서"
+  // 자동 실행을 끄려면: .vscode/settings.json 의 "task.allowAutomaticTasks" 를 "off" 로
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Claude 세션 이어서",
+      "type": "shell",
+      "command": "claude --continue || claude",
+      "windows": {
+        "command": "claude --continue; if ($LASTEXITCODE -ne 0) { claude }",
+        "options": {
+          "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] }
+        }
+      },
+      "options": { "cwd": "${workspaceFolder}" },
+      "runOptions": { "runOn": "folderOpen" },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

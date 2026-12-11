@@ -14,10 +14,10 @@ https://github.com/scg5376-beep/ai-drama-workflow-kit 저장소를 내 홈 폴�
 | 2 | Git · Python 3.12 · Node.js · VS Code · FFmpeg · GitHub CLI · Blender 설치 | 관리자 권한 창 «예» | 15~30분 |
 | 3 | Python 패키지(faster-whisper 받아쓰기, OpenCV 등) + VS Code 확장(Claude Code·Python·한국어) | — | 5분 |
 | 4 | 설치 확인 표(`check_env.py`) + 받아쓰기 모델 내려받기(1.5GB) | ❌ 가 나오면 시키는 대로 Claude Code 재시작 | 5분 |
-| 5 | 전역 규칙(한국어 답변·돈은 승인 뒤·추측 금지) 넣기 | 이미 있으면 «합칠까요?»에 대답 | 1분 |
+| 5 | Claude Code 전역 세팅: 상태줄(대화 기억·사용량) · 전역 규칙(한국어 답변·돈은 승인 뒤·추측 금지) | 바뀔 내용 확인, 이미 있으면 «합칠까요?»에 대답 | 1분 |
 | 6 | 새 드라마 작업 폴더 만들기 + Remotion 준비 | 제목 대답 | 5분 |
 | 7 | 힉스필드 연결 안내 | 브라우저에서 클릭 | 5분 |
-| 8 | VS Code 로 작업 폴더 열기 | «신뢰합니다» | — |
+| 8 | VS Code 세팅(Claude 창 아래 패널 · 확장 · 작업 영역) 후 열기 — [vscode.md](vscode.md) | «신뢰합니다» · «자동 작업 허용» · «추천 확장 모두 설치» | 3분 |
 
 ## 자주 뜨는 확인 창
 

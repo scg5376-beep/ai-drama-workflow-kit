@@ -39,6 +39,7 @@ https://github.com/scg5376-beep/ai-drama-workflow-kit
 | [step0-prepare.md](docs/step0-prepare.md) | 준비물·비용·PC 사양 |
 | [step1-install-claude-code.md](docs/step1-install-claude-code.md) | 터미널 여는 법, Claude Code 설치 |
 | [step2-auto-setup.md](docs/step2-auto-setup.md) | 자동 세팅 문장과, 그 뒤에 자동으로 일어나는 일 |
+| [vscode.md](docs/vscode.md) | ★ VS Code 세팅 — 화면 배치·자동 세션 이어받기·상태줄·여러 작품 작업 영역 |
 | [step3-first-drama.md](docs/step3-first-drama.md) | 첫 드라마 시작 — Claude Code에 무엇을 말하나 |
 | [higgsfield.md](docs/higgsfield.md) | 힉스필드 연결·크레딧 안전장치 |
 | [workflow.md](docs/workflow.md) | ★ 한 편 만드는 공정 11단계와 역할 분담 |
@@ -60,12 +61,15 @@ setup/
   requirements.txt       Python 패키지 (faster-whisper, opencv, numpy, pillow…)
   check_env.py           설치가 다 됐는지 표로 확인
   new_drama.py           template/ 를 복사해 새 드라마 작업 폴더를 만듦
-  global/CLAUDE.md       모든 작업에 공통으로 적용할 «전역 규칙» 견본
+  vscode_setup.py        VS Code 사용자 설정·확장·작업 영역(여러 작품 한 창) 세팅
+  claude_global.py       Claude Code 상태줄·경로 신뢰 훅·전역 규칙 넣기
+  global/                전역 규칙 견본(CLAUDE.md) · 상태줄 · 훅
 template/                새 드라마 작업 폴더의 뼈대 (new_drama.py 가 복사)
   CLAUDE.md              Claude Code가 이 폴더에서 일할 때 지킬 규칙
   docs/                  길라잡이·경로대장·공정·규칙 파일·연출사전·확정대장·작업일지
   도구/                   편집·검사 도구 (Python + FFmpeg) · 돈 드는 생성 직전 검사 훅
   편집_리모션/            Remotion 자막·제목 카드 견본
+  .vscode/               폴더 열면 Claude 세션 자동 이어받기 · 한글 깨짐 방지 · 추천 확장
   .claude/               훅 설정 · 스킬(/start-work /end-work /add-rule) · 조사 담당 에이전트
 ```
 

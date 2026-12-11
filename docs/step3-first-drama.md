@@ -1,6 +1,6 @@
 # STEP 3 — 첫 드라마 시작: Claude Code 에 무엇을 말하나
 
-VS Code 에서 작업 폴더를 열고, 왼쪽 Claude 아이콘(또는 아래 터미널에서 `claude`)으로 대화를 시작한다.
+VS Code 에서 작업 폴더(또는 `작업.code-workspace`)를 열면 아래 패널에 Claude Code 가 지난 대화를 이어서 자동으로 뜬다. 안 뜨면 [vscode.md](vscode.md) «자주 묻는 것».
 
 ## 매번 시작할 때
 
