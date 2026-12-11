@@ -5,7 +5,7 @@
 | 계정 | 필요한 때 | 메모 |
 |---|---|---|
 | **Claude** (claude.ai) — Pro 또는 Max 구독 | 지금 | Claude Code 는 무료 요금제로 쓸 수 없다. 영상 작업은 대화가 길어서 Max 가 편하다 |
-| **힉스필드** (higgsfield.ai) | 영상을 실제로 뽑을 때 | 영상·음성·이미지 생성 크레딧. 가입은 미리 해 두면 STEP 4 에서 바로 연결 |
+| **힉스필드** (higgsfield.ai) **또는 드리미나** (dreamina.capcut.com) | 영상을 실제로 뽑을 때 | 힉스필드 = Claude Code 가 직접 생성(자동) · 드리미나 = 내가 생성 버튼만 누르는 반자동([dreamina.md](dreamina.md)) |
 | GitHub (github.com) | 선택 | 작업 폴더 백업·여러 PC 에서 이어 하기 |
 | 음성 합성(TTS) 서비스 | 선택 | 화면 밖 내레이션을 쓸 때. 힉스필드 음성 생성으로도 된다 |
 

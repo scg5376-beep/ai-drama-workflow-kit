@@ -37,7 +37,7 @@ ai-drama-workflow-kit 키트를 최신판으로 업데이트해줘. 키트 폴�
 | **STEP 1** | 터미널 열고 Claude Code 설치·로그인 | 나 (명령 2줄 복사·붙여넣기) | 10분 |
 | **STEP 2** | Claude Code에 **«자동 세팅 문장»** 하나 붙여 넣기 → VS Code·Python·FFmpeg·Whisper·Blender·Node·Remotion 설치, 확인까지 자동 | Claude Code | 20~40분 |
 | **STEP 3** | 새 드라마 작업 폴더 만들기 (공정·규칙·도구·안전장치가 들어 있는 뼈대) | Claude Code | 2분 |
-| **STEP 4** | 힉스필드 연결 | 나 (클릭 몇 번) + Claude Code 확인 | 5분 |
+| **STEP 4** | 힉스필드 연결 (드리미나 사용자는 건너뜀 → [dreamina.md](docs/dreamina.md)) | 나 (클릭 몇 번) + Claude Code 확인 | 5분 |
 | **STEP 5~** | 세계관 → 캐스팅 → 마스터피스 → 대본 → 씬표 → 시작 그림 → 영상 → 편집 | Claude Code와 대화하며 | 작품마다 |
 
 자세한 설명: [`docs/`](docs/) 폴더 — 순서대로 읽으면 됩니다.
@@ -50,6 +50,7 @@ ai-drama-workflow-kit 키트를 최신판으로 업데이트해줘. 키트 폴�
 | [vscode.md](docs/vscode.md) | ★ VS Code 세팅 — 화면 배치·자동 세션 이어받기·상태줄·여러 작품 작업 영역 |
 | [step3-first-drama.md](docs/step3-first-drama.md) | 첫 드라마 시작 — Claude Code에 무엇을 말하나 |
 | [higgsfield.md](docs/higgsfield.md) | 힉스필드 연결·크레딧 안전장치 |
+| [dreamina.md](docs/dreamina.md) | **드리미나 사용자** — 공식 연결이 없어 «생성만 사람, 나머지 Claude» 반자동으로 |
 | [guide-system.md](docs/guide-system.md) | ★★ 길라잡이 — 규칙 누락·대화 압축 누락·세션 누락을 막는 뼈대와 자동 장치 |
 | [workflow.md](docs/workflow.md) | ★ 한 편 만드는 공정 11단계와 역할 분담 |
 | [data-organization.md](docs/data-organization.md) | ★ 자료 정리법 — 폴더·경로대장·작업일지·영수증·옛 판 정리 |

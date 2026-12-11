@@ -1,5 +1,7 @@
 # 힉스필드 연결과 크레딧 안전장치
 
+> 드리미나를 쓴다면 → [dreamina.md](dreamina.md) (공식 연결이 없어 반자동)
+
 ## 연결 — 둘 중 하나
 
 ### A. claude.ai 커넥터 (추천 — 채팅과 Claude Code 에서 같이 쓰임)
