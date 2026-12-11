@@ -1,21 +1,52 @@
-MIT License
+ai-drama-workflow-kit 이용 조건 (License)
+Copyright (c) 2026 scg5376-beep. All rights reserved.
 
-Copyright (c) 2026 ai-drama-workflow-kit contributors
+이 저장소의 모든 내용(문서·안내문·규칙·템플릿·코드·스크립트, 이하 «키트»)의 저작권은 저작자에게 있습니다.
+아래에서 허락한 것 말고는 어떤 권리도 주지 않습니다.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+■ 허락하는 것
+1. 이 GitHub 저장소(https://github.com/scg5376-beep/ai-drama-workflow-kit)에서 키트를 보고 읽는 것.
+2. 키트를 내 컴퓨터에 내려받아(git clone 등) 설치하고, 나 또는 내 팀의 영상 제작에 쓰는 것.
+3. 그 용도를 위해 내 컴퓨터 안에서 키트를 고쳐 쓰는 것, 그리고 키트가 만들어 주는 내 작업 폴더를
+   나 또는 내 팀만 볼 수 있는 비공개 저장소에 백업하는 것.
+4. 이 저장소의 링크(주소)를 다른 사람에게 알리고 공유하는 것.
+5. 키트를 써서 만든 내 영상·이미지·대본 등 결과물은 키트와 별개로 내 것이며, 자유롭게 쓰고 공개·판매할 수 있습니다.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+■ 금지하는 것 (저작자의 서면 허락 없이)
+1. 키트의 전부 또는 일부를 — 그대로든 고쳐서든, 번역하거나 요약해서든 — 다른 곳에 올리거나 배포하는 것.
+   예: 다른 GitHub·GitLab 공개 저장소, 블로그, 카페, 커뮤니티 게시글, 노션·문서 공유, 파일 공유,
+   전자책, 강의·강좌 자료, 유료·무료 템플릿 판매.
+2. 키트를 팔거나, 키트를 넣은 상품·서비스·강의를 파는 것.
+3. 이 이용 조건과 저작권 표시를 지우거나 바꾸는 것.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+※ GitHub 이용약관에 따라 GitHub 안에서의 «포크(fork)»는 막을 수 없습니다. 다만 포크한 사본도
+   위 «금지하는 것»의 적용을 받으며, 포크를 통해 키트를 공개 배포하는 것도 금지입니다.
+※ 2026-12-11 이 조건으로 바꾸기 전에 MIT 라이선스로 받은 판에는 그때의 MIT 조건이 적용됩니다.
+
+■ 보증 없음
+키트는 «있는 그대로» 제공됩니다. 키트를 써서 생긴 손해(크레딧·비용 지출, 계정 문제, 파일 손실 등)에 대해
+저작자는 책임지지 않습니다.
+
+문의·허락 요청: 이 저장소의 GitHub Issues
+
+
+---------------------------------------------------------------------------
+English summary (the Korean text above prevails)
+
+Copyright (c) 2026 scg5376-beep. All rights reserved.
+
+You MAY: view this repository on GitHub; clone and install it on your own machine; use and modify it
+privately to produce your own (or your team's) videos; back up the project folders it generates in a
+private repository; share the link to this repository. Videos, images and scripts you create with the
+kit are yours.
+
+You may NOT, without prior written permission: redistribute, republish, post, upload or share the kit,
+in whole or in part, modified or not, translated or summarized, anywhere else (other public repositories,
+blogs, forums, documents, file sharing, e-books, courses, template stores); sell the kit or any product,
+service or course that includes it; remove or alter this notice.
+
+Forks created through GitHub's fork feature are subject to the same restrictions and may not be used to
+redistribute the kit. Versions obtained under the earlier MIT license (before 2026-12-11) remain under MIT.
+
+THE KIT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS NOT LIABLE FOR ANY DAMAGES
+ARISING FROM ITS USE.
