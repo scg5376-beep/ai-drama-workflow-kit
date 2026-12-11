@@ -19,6 +19,14 @@ https://github.com/scg5376-beep/ai-drama-workflow-kit
 이 링크의 START_HERE_LLM.md 를 읽고, 내가 처음부터 따라 할 수 있게 한 단계씩 안내해줘. 나는 터미널을 몰라.
 ```
 
+### 🔄 이미 설치했다면 (업데이트)
+
+드라마 폴더가 있는 VS Code 의 Claude Code 에 이 문장을 붙여 넣으세요. 키트·내 PC·기존 드라마 폴더를 최신판에 맞추고, **내가 쓴 내용(작업일지·경로대장·대본·고친 규칙)은 덮어쓰지 않습니다.** 바뀐 내용: [CHANGELOG.md](CHANGELOG.md)
+
+```
+ai-drama-workflow-kit 키트를 최신판으로 업데이트해줘. 키트 폴더에서 git pull 하고, setup/UPDATE.md 를 끝까지 읽은 다음 거기 적힌 순서대로 내 PC 와 내 드라마 폴더들을 맞춰줘. 내가 쓴 내용은 덮어쓰지 말고, 바뀌는 건 먼저 보여줘.
+```
+
 ---
 
 ## 전체 흐름 한눈에
@@ -62,6 +70,7 @@ setup/
   requirements.txt       Python 패키지 (faster-whisper, opencv, numpy, pillow…)
   check_env.py           설치가 다 됐는지 표로 확인
   new_drama.py           template/ 를 복사해 새 드라마 작업 폴더를 만듦
+  UPDATE.md · update_drama.py   이미 설치한 사람용 업데이트 (기존 드라마 폴더를 최신 구조로, 사용자 내용 보존)
   vscode_setup.py        VS Code 한글화·사용자 설정·확장·작업 영역(여러 작품 한 창) 세팅
   claude_global.py       Claude Code 상태줄·경로 신뢰 훅·전역 규칙 넣기
   global/                전역 규칙 견본(CLAUDE.md) · 상태줄 · 훅
