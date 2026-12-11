@@ -84,6 +84,12 @@ python KIT/setup/claude_global.py
 
 ## 6단계 — VS Code 세팅 (자세한 이유: [`../docs/vscode.md`](../docs/vscode.md))
 
+0. **한글화** — VS Code 메뉴·화면을 한국어로(한국어 언어 팩 + 표시 언어 `"locale": "ko"`) + git 한글 파일 이름 깨짐 방지:
+   ```
+   python KIT/setup/vscode_setup.py 한글
+   python KIT/setup/vscode_setup.py 한글 --적용
+   ```
+   사용자가 이미 VS Code 를 열어 둔 상태면 «VS Code 창을 전부 닫았다가 다시 열어야 한국어로 바뀝니다»라고 알린다.
 1. 내 VS Code 전체 설정 — 바뀔 내용을 보여 주고 `--적용`:
    ```
    python KIT/setup/vscode_setup.py 사용자설정
@@ -126,4 +132,5 @@ python KIT/setup/claude_global.py
 이번 드라마는 «(한 줄 소개)» 야. 세계관·인물 바이블부터 같이 잡자.
 ```
 
-끝으로 [`../docs/step3-first-drama.md`](../docs/step3-first-drama.md) 를 읽어 보라고 안내한다.
+끝으로 사용자에게 한 줄로 알린다: «작업 폴더의 `docs/길라잡이.md` 가 모든 규칙의 지도이고, 세션을 열거나 대화가 길어져 요약될 때마다 자동으로 다시 읽힙니다.»
+그리고 [`../docs/step3-first-drama.md`](../docs/step3-first-drama.md) · [`../docs/guide-system.md`](../docs/guide-system.md) 를 읽어 보라고 안내한다.

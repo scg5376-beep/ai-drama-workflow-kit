@@ -66,6 +66,15 @@ except Exception:
 add("VS Code 확장 Claude Code", "anthropic.claude-code" in exts, "anthropic.claude-code",
     "code --install-extension anthropic.claude-code")
 
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from vscode_setup import load_jsonc
+    loc = load_jsonc(os.path.join(os.path.expanduser("~"), ".vscode", "argv.json")).get("locale", "")
+except Exception:
+    loc = ""
+add("VS Code 메뉴 한국어", loc == "ko" and "ms-ceintl.vscode-language-pack-ko" in exts, f"locale={loc or '없음'}",
+    "python setup/vscode_setup.py 한글 --적용")
+
 if "--whisper" in sys.argv:
     try:
         from faster_whisper import WhisperModel

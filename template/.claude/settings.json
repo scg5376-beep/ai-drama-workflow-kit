@@ -1,5 +1,28 @@
 {
   "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"{{파이썬}}\" \"$CLAUDE_PROJECT_DIR/도구/훅_세션시작.py\"",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"{{파이썬}}\" \"$CLAUDE_PROJECT_DIR/도구/훅_길안내.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
     "PreToolUse": [
       {
         "matcher": "mcp__.*__(generate_(video|audio|image)(_batch)?|estimate_(video|audio|image)_cost)",
@@ -15,6 +38,11 @@
     "Stop": [
       {
         "hooks": [
+          {
+            "type": "command",
+            "command": "\"{{파이썬}}\" \"$CLAUDE_PROJECT_DIR/도구/훅_마무리검사.py\"",
+            "timeout": 30
+          },
           {
             "type": "command",
             "command": "\"{{파이썬}}\" \"$CLAUDE_PROJECT_DIR/도구/옛판_정리.py\" 작품 --지움 --조용히",

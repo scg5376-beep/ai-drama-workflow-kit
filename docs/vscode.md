@@ -22,6 +22,7 @@
 
 | 어디 | 파일 | 들어간 것 | 만드는 것 |
 |---|---|---|---|
+| 내 VS Code 전체 | `~/.vscode/argv.json` + 언어 팩 | **메뉴·화면 한국어**(`"locale": "ko"`) · git 한글 파일 이름 깨짐 방지 | `setup/vscode_setup.py 한글 --적용` |
 | 내 VS Code 전체 | 사용자 `settings.json` | Claude 창 아래 패널 · 시작 화면 끔 · 화면 낭독기 안내 끔 · 자동 저장 · 여러 줄 붙여넣기 경고 끔 | `setup/vscode_setup.py 사용자설정 --적용` |
 | 작품 폴더 하나 | `<작품>/.vscode/settings.json` | 자동 세션 이어받기 허용 · 터미널 한글 깨짐 방지(PYTHONUTF8) · 영상·node_modules 검색 제외 · 문서 줄바꿈 | 새 드라마 폴더에 처음부터 들어 있음 |
 | 작품 폴더 하나 | `<작품>/.vscode/tasks.json` | 폴더 열면 `claude --continue` (이어 갈 대화가 없으면 새로) | 〃 |
@@ -51,6 +52,8 @@
 
 | 증상 | 해결 |
 |---|---|
+| 메뉴가 아직 영어 | VS Code 창을 **전부** 닫았다 다시 연다. 그래도 영어면 `Ctrl+Shift+P` → `Configure Display Language` → `한국어` → 다시 시작 |
+| git 에서 한글 파일 이름이 `"\354\236\221"` 같은 숫자로 보임 | `git config --global core.quotepath false` (한글화 스크립트가 해 줌) |
 | 폴더를 열어도 Claude 가 자동으로 안 뜸 | `Ctrl+Shift+P` → `Tasks: Manage Automatic Tasks` → `Allow Automatic Tasks` (한 번만) |
 | 자동으로 뜨는 게 싫음 | `<작품>/.vscode/settings.json` 의 `"task.allowAutomaticTasks"` 를 `"off"` |
 | 상태줄이 안 보임 | Claude Code 를 껐다 켠다. Windows 에서 VS Code 로 열 때만 안 보이면 «경로 신뢰 고침 훅»이 들어갔는지 확인(`setup/claude_global.py`) |

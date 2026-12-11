@@ -42,6 +42,7 @@ https://github.com/scg5376-beep/ai-drama-workflow-kit
 | [vscode.md](docs/vscode.md) | ★ VS Code 세팅 — 화면 배치·자동 세션 이어받기·상태줄·여러 작품 작업 영역 |
 | [step3-first-drama.md](docs/step3-first-drama.md) | 첫 드라마 시작 — Claude Code에 무엇을 말하나 |
 | [higgsfield.md](docs/higgsfield.md) | 힉스필드 연결·크레딧 안전장치 |
+| [guide-system.md](docs/guide-system.md) | ★★ 길라잡이 — 규칙 누락·대화 압축 누락·세션 누락을 막는 뼈대와 자동 장치 |
 | [workflow.md](docs/workflow.md) | ★ 한 편 만드는 공정 11단계와 역할 분담 |
 | [data-organization.md](docs/data-organization.md) | ★ 자료 정리법 — 폴더·경로대장·작업일지·영수증·옛 판 정리 |
 | [rules-system.md](docs/rules-system.md) | ★ 규칙 정리법 — 피드백 한 마디를 «다시는 안 틀리는 규칙»으로 바꾸는 법 |
@@ -61,19 +62,21 @@ setup/
   requirements.txt       Python 패키지 (faster-whisper, opencv, numpy, pillow…)
   check_env.py           설치가 다 됐는지 표로 확인
   new_drama.py           template/ 를 복사해 새 드라마 작업 폴더를 만듦
-  vscode_setup.py        VS Code 사용자 설정·확장·작업 영역(여러 작품 한 창) 세팅
+  vscode_setup.py        VS Code 한글화·사용자 설정·확장·작업 영역(여러 작품 한 창) 세팅
   claude_global.py       Claude Code 상태줄·경로 신뢰 훅·전역 규칙 넣기
   global/                전역 규칙 견본(CLAUDE.md) · 상태줄 · 훅
 template/                새 드라마 작업 폴더의 뼈대 (new_drama.py 가 복사)
   CLAUDE.md              Claude Code가 이 폴더에서 일할 때 지킬 규칙
-  docs/                  길라잡이·경로대장·공정·규칙 파일·연출사전·확정대장·작업일지
-  도구/                   편집·검사 도구 (Python + FFmpeg) · 돈 드는 생성 직전 검사 훅
+  docs/                  ★ 길라잡이(최상위 지도) · 규칙/(공통_시작·공통_마무리·일별 규칙) · 경로대장 · 인수인계 · 작업일지 · 확정대장 · 연출사전
+  도구/                   편집·검사 도구 (Python + FFmpeg) · 자동 장치 훅(세션 시작·길안내·마무리 검사·돈 생성 검사)
   편집_리모션/            Remotion 자막·제목 카드 견본
   .vscode/               폴더 열면 Claude 세션 자동 이어받기 · 한글 깨짐 방지 · 추천 확장
   .claude/               훅 설정 · 스킬(/start-work /end-work /add-rule) · 조사 담당 에이전트
 ```
 
-## 이 방식의 핵심 5가지
+## 이 방식의 핵심 6가지
+
+0. **길라잡이가 최상위 지도.** «어떤 일 → 어떤 규칙 파일» 표 한 장을, 세션 시작·대화 압축 때마다 자동으로 다시 읽히고 사용자 말에 맞는 규칙 파일을 자동으로 알려 준다. 규칙·세션 누락을 기계가 막는다([guide-system.md](docs/guide-system.md)).
 
 1. **돈은 «승인» 뒤에만.** 영상·음성 생성 직전에 자동 검사(훅)가 돌고, 견적 → 사람의 «승인» → 생성 순서를 강제합니다.
 2. **기억은 파일에.** 대화는 길어지면 잊힙니다. 경로·계정은 `경로대장`, 한 일·들은 말은 `작업일지`에 바로 적고, 다음 작업은 그걸 읽고 시작합니다.

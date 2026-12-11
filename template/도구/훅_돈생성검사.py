@@ -104,7 +104,7 @@ if 1 not in 검사_끔 and prompt_text:
 # 2) 소리 문장 · 숨 단어
 if kind == "video" and 2 not in 검사_끔 and prompt_text:
     if not re.search(r"no background music", prompt_text, re.I):
-        problems.append("2) 영상 지시문 끝에 «Audio: no background music, …» 문장이 없습니다(docs/규칙_영상생성.md §2).")
+        problems.append("2) 영상 지시문 끝에 «Audio: no background music, …» 문장이 없습니다(docs/규칙/영상생성.md §2).")
     bad = re.findall(r"\b(breath\w*|sigh\w*|exhal\w*)\b", re.sub(r"[Nn]o (deep )?sighs?|no audible breathing", "", prompt_text), re.I)
     if bad:
         problems.append(f"2) 지시문에 숨 단어 {sorted(set(bad))} — 쓰면 그대로 넣습니다. 빼세요.")
