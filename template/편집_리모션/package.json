@@ -1,0 +1,20 @@
+{
+  "name": "drama-remotion",
+  "private": true,
+  "description": "제목 카드·자막 같은 글자 화면을 코드로 만드는 Remotion 견본",
+  "scripts": {
+    "studio": "remotion studio",
+    "title": "remotion render src/index.ts TitleCard out/제목카드.mp4",
+    "end": "remotion render src/index.ts EndCard out/끝카드.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "remotion": "4.0.549",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.0",
+    "typescript": "5.8.3"
+  }
+}

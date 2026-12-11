@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*__(generate_(video|audio|image)(_batch)?|estimate_(video|audio|image)_cost)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"{{파이썬}}\" \"$CLAUDE_PROJECT_DIR/도구/훅_돈생성검사.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"{{파이썬}}\" \"$CLAUDE_PROJECT_DIR/도구/옛판_정리.py\" 작품 --지움 --조용히",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  },
+  "env": {
+    "PYTHONUTF8": "1"
+  }
+}

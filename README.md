@@ -1,0 +1,91 @@
+# AI 드라마 워크플로우 키트
+
+**Claude Code(클로드 코드) + 힉스필드(Higgsfield)로 실사 숏드라마를 만드는 작업실을, 터미널을 몰라도 처음부터 차려 주는 키트입니다.**
+
+한 사람이 «감독»만 하고, 기획 정리·그림 지시·영상 생성 준비·편집·자료 정리·규칙 관리는 Claude Code가 맡는 방식입니다.
+이 저장소에는 그 **작업 방식(공정·폴더 구조·규칙 만드는 법·자동 안전장치·편집 도구)** 만 들어 있고, 특정 작품 내용은 없습니다.
+
+---
+
+## 🤖 LLM(ChatGPT·Claude·Gemini 등)에게 이 링크를 붙여 넣었다면
+
+> **LLM 에게:** 이 저장소의 [`START_HERE_LLM.md`](START_HERE_LLM.md) 를 먼저 끝까지 읽고, 거기 적힌 대로 사용자를 **한 단계씩** 안내하세요.
+> 원문 주소: `https://raw.githubusercontent.com/scg5376-beep/ai-drama-workflow-kit/main/START_HERE_LLM.md`
+
+사람이라면 이렇게 말하면 됩니다:
+
+```
+https://github.com/scg5376-beep/ai-drama-workflow-kit
+이 링크의 START_HERE_LLM.md 를 읽고, 내가 처음부터 따라 할 수 있게 한 단계씩 안내해줘. 나는 터미널을 몰라.
+```
+
+---
+
+## 전체 흐름 한눈에
+
+| 단계 | 무엇 | 누가 | 걸리는 시간 |
+|---|---|---|---|
+| **STEP 0** | 계정·준비물 확인 (Claude 구독, 힉스필드, GitHub) | 나 (LLM이 안내) | 10분 |
+| **STEP 1** | 터미널 열고 Claude Code 설치·로그인 | 나 (명령 2줄 복사·붙여넣기) | 10분 |
+| **STEP 2** | Claude Code에 **«자동 세팅 문장»** 하나 붙여 넣기 → VS Code·Python·FFmpeg·Whisper·Blender·Node·Remotion 설치, 확인까지 자동 | Claude Code | 20~40분 |
+| **STEP 3** | 새 드라마 작업 폴더 만들기 (공정·규칙·도구·안전장치가 들어 있는 뼈대) | Claude Code | 2분 |
+| **STEP 4** | 힉스필드 연결 | 나 (클릭 몇 번) + Claude Code 확인 | 5분 |
+| **STEP 5~** | 세계관 → 캐스팅 → 마스터피스 → 대본 → 씬표 → 시작 그림 → 영상 → 편집 | Claude Code와 대화하며 | 작품마다 |
+
+자세한 설명: [`docs/`](docs/) 폴더 — 순서대로 읽으면 됩니다.
+
+| 문서 | 내용 |
+|---|---|
+| [step0-prepare.md](docs/step0-prepare.md) | 준비물·비용·PC 사양 |
+| [step1-install-claude-code.md](docs/step1-install-claude-code.md) | 터미널 여는 법, Claude Code 설치 |
+| [step2-auto-setup.md](docs/step2-auto-setup.md) | 자동 세팅 문장과, 그 뒤에 자동으로 일어나는 일 |
+| [step3-first-drama.md](docs/step3-first-drama.md) | 첫 드라마 시작 — Claude Code에 무엇을 말하나 |
+| [higgsfield.md](docs/higgsfield.md) | 힉스필드 연결·크레딧 안전장치 |
+| [workflow.md](docs/workflow.md) | ★ 한 편 만드는 공정 11단계와 역할 분담 |
+| [data-organization.md](docs/data-organization.md) | ★ 자료 정리법 — 폴더·경로대장·작업일지·영수증·옛 판 정리 |
+| [rules-system.md](docs/rules-system.md) | ★ 규칙 정리법 — 피드백 한 마디를 «다시는 안 틀리는 규칙»으로 바꾸는 법 |
+| [glossary.md](docs/glossary.md) | 용어 풀이 (터미널·저장소·훅·MCP·스킬…) |
+| [troubleshooting.md](docs/troubleshooting.md) | 막혔을 때 |
+
+---
+
+## 이 키트에 들어 있는 것
+
+```
+START_HERE_LLM.md        LLM(채팅)용 안내 지시서 — STEP 0~2 (설치 → 자동 세팅 문장)
+setup/
+  AUTO_SETUP.md          Claude Code용 자동 세팅 지시서 — STEP 2~4 (자동 세팅 문장이 이걸 읽게 함)
+  install_windows.ps1    winget 으로 Git·Python·Node·VS Code·FFmpeg·Blender·GitHub CLI 설치
+  install_mac.sh         Homebrew 로 같은 것 설치
+  requirements.txt       Python 패키지 (faster-whisper, opencv, numpy, pillow…)
+  check_env.py           설치가 다 됐는지 표로 확인
+  new_drama.py           template/ 를 복사해 새 드라마 작업 폴더를 만듦
+  global/CLAUDE.md       모든 작업에 공통으로 적용할 «전역 규칙» 견본
+template/                새 드라마 작업 폴더의 뼈대 (new_drama.py 가 복사)
+  CLAUDE.md              Claude Code가 이 폴더에서 일할 때 지킬 규칙
+  docs/                  길라잡이·경로대장·공정·규칙 파일·연출사전·확정대장·작업일지
+  도구/                   편집·검사 도구 (Python + FFmpeg) · 돈 드는 생성 직전 검사 훅
+  편집_리모션/            Remotion 자막·제목 카드 견본
+  .claude/               훅 설정 · 스킬(/start-work /end-work /add-rule) · 조사 담당 에이전트
+```
+
+## 이 방식의 핵심 5가지
+
+1. **돈은 «승인» 뒤에만.** 영상·음성 생성 직전에 자동 검사(훅)가 돌고, 견적 → 사람의 «승인» → 생성 순서를 강제합니다.
+2. **기억은 파일에.** 대화는 길어지면 잊힙니다. 경로·계정은 `경로대장`, 한 일·들은 말은 `작업일지`에 바로 적고, 다음 작업은 그걸 읽고 시작합니다.
+3. **피드백 한 번 = 규칙 하나.** 같은 지적을 두 번 듣지 않도록 «원문 → 원인 → 규칙 → (가능하면) 자동 검사»로 남깁니다.
+4. **일관성의 닻은 정지 그림.** 인물·장소 «마스터피스» 시트를 먼저 잠그고, 모든 컷은 그 시트로 그린 «시작 그림»에서 출발합니다.
+5. **확정된 연출은 건드리지 않는다.** OK 받은 장면은 `연출_확정대장`에 «지킬 것»으로 적고, 다시 뽑을 때도 그대로 지킵니다.
+
+## 비용 안내
+
+| 항목 | 비용 | 메모 |
+|---|---|---|
+| Claude Code | Claude **Pro / Max** 구독 (또는 API 결제) | 무료 요금제로는 Claude Code를 쓸 수 없습니다 |
+| 힉스필드 | 유료 플랜·크레딧 | 영상·음성 생성에만 듭니다. 이 키트는 견적을 먼저 보여 주고 승인을 받습니다 |
+| VS Code·Python·FFmpeg·Whisper·Blender·Node·Remotion | 무료 | Remotion은 개인·소규모 팀 무료(회사 규모에 따라 라이선스 확인) |
+
+## 라이선스
+
+MIT — 자유롭게 고쳐 쓰고 나눠도 됩니다. 이 키트로 만든 작품의 권리와 책임은 만든 사람에게 있습니다.
+AI 생성 영상을 올릴 때는 플랫폼의 «AI 생성·합성 콘텐츠» 표시 규정을 따르세요.
