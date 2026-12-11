@@ -10,14 +10,15 @@ Copyright (c) 2026 scg5376-beep. All rights reserved.
 3. 그 용도를 위해 내 컴퓨터 안에서 키트를 고쳐 쓰는 것, 그리고 키트가 만들어 주는 내 작업 폴더를
    나 또는 내 팀만 볼 수 있는 비공개 저장소에 백업하는 것.
 4. 이 저장소의 링크(주소)를 다른 사람에게 알리고 공유하는 것.
-5. 키트를 써서 만든 내 영상·이미지·대본 등 결과물은 키트와 별개로 내 것이며, 자유롭게 쓰고 공개·판매할 수 있습니다.
+5. 키트를 써서 만든 내 영상·이미지·대본 등 작품의 권리는 만든 사람에게 있습니다. 출처 표시 없이 자유롭게 쓰고 공개·판매할 수 있습니다.
 
 ■ 금지하는 것 (저작자의 서면 허락 없이)
 1. 키트의 전부 또는 일부를 — 그대로든 고쳐서든, 번역하거나 요약해서든 — 다른 곳에 올리거나 배포하는 것.
    예: 다른 GitHub·GitLab 공개 저장소, 블로그, 카페, 커뮤니티 게시글, 노션·문서 공유, 파일 공유,
    전자책, 강의·강좌 자료, 유료·무료 템플릿 판매.
 2. 키트를 팔거나, 키트를 넣은 상품·서비스·강의를 파는 것.
-3. 이 이용 조건과 저작권 표시를 지우거나 바꾸는 것.
+3. 키트나 그 일부를 자기가 만든 것처럼 소개·공개하는 것(출처를 숨기거나 저작자를 바꿔 적는 것 포함).
+4. 이 이용 조건과 저작권 표시를 지우거나 바꾸는 것.
 
 ※ GitHub 이용약관에 따라 GitHub 안에서의 «포크(fork)»는 막을 수 없습니다. 다만 포크한 사본도
    위 «금지하는 것»의 적용을 받으며, 포크를 통해 키트를 공개 배포하는 것도 금지입니다.
@@ -43,7 +44,7 @@ kit are yours.
 You may NOT, without prior written permission: redistribute, republish, post, upload or share the kit,
 in whole or in part, modified or not, translated or summarized, anywhere else (other public repositories,
 blogs, forums, documents, file sharing, e-books, courses, template stores); sell the kit or any product,
-service or course that includes it; remove or alter this notice.
+service or course that includes it; present the kit or any part of it as your own work; remove or alter this notice.
 
 Forks created through GitHub's fork feature are subject to the same restrictions and may not be used to
 redistribute the kit. Versions obtained under the earlier MIT license (before 2026-12-11) remain under MIT.
